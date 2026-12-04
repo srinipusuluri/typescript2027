@@ -12,3 +12,9 @@ A friendly, single-page TypeScript course: **https://srinipusuluri.github.io/typ
 Deep links go straight to a lesson, e.g. `#core-func`, `#types-narrow`, `#adv-generics`, `#ai-llm`.
 
 Part of [AI Virtual University](https://srinipusuluri.github.io/AIWorld/), and a companion to [Python 2027](https://srinipusuluri.github.io/python2027/).
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
